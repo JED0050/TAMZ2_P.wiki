@@ -1,0 +1,1 @@
+Školní projekt, mobilní aplikace pro android telefony. Poctavička má určitý časový limit během kterého sbírá ovoce dokod limit nevyprší, zároveň musí čelit nepřátelům v podobě zkaženého jídla a nepřátel.
